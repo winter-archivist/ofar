@@ -1,0 +1,184 @@
+ [
+  {
+    "code": "field-tender",
+    "type": "positive",
+    "attributes": {
+      "produceDropRate": 0.5,
+      "wildCropDropRate": 0.3,
+    }
+  },
+  {
+    "code": "clean-harvester",
+    "type": "positive",
+    "attributes": {
+      "animalLootDropRate": 0.35,
+    }
+  },
+  {
+    "code": "pious-harvester",
+    "type": "negative",
+    "attributes": {
+      "animalHarvestingSpeed": -1.75,
+    }
+  },
+  {
+    "code": "path-walker",
+    "type": "negative",
+    "attributes": {
+      "walkspeed": -0.3,
+    }
+  },
+  {
+    "code": "farmer-not-a-fighter",
+    "type": "negative",
+    "attributes": {
+      "maxhealthExtraPoints": -1.5,
+      "rangedWeaponsDamage": -0.20,
+      "rangedWeaponsAcc": -0.10,
+    }
+  },
+
+
+
+  {
+    "code": "butcher",
+    "type": "positive",
+    "attributes": {
+      "meleeWeaponsDamage": 0.20,
+    }
+  },
+  {
+    "code": "carcass-worker",
+    "type": "positive",
+    "attributes": {
+      "animalHarvestingSpeed": 0.15,
+      "animalLootDropRate": 0.35,
+    }
+  },
+  {
+    "code": "path-maker",
+    "type": "positive",
+    "attributes": {
+      "walkspeed": 0.20,
+    }
+  },
+  {
+    "code": "meat-not-grain",
+    "type": "negative",
+    "attributes": {
+      "produceDropRate": -0.75,
+      "wildCropDropRate": -0.5
+    }
+  },
+  {
+    "code": "cleavers-dont-work-on-rocks",
+    "type": "negative",
+    "attributes": {
+      "miningSpeedMul": -0.1,
+      "oreDropRate": -0.75,
+    }
+  },
+  {
+    "code": "bad-ranged",
+    "type": "negative",
+    "attributes": {
+      "rangedWeaponsDamage": 0.85,
+      "rangedWeaponsAcc": 0.85,
+      "rangedWeaponsSpeed": 0.85,
+      "bowDrawStrength": 0.85,
+    }
+  },
+  {
+    "code": "fast-metabolism",
+    "type": "negative",
+    "attributes": {
+      "hungerrate": 0.20,
+    }
+  },
+
+
+
+  {
+    "code": "scaredy-cat",
+    "type": "positive",
+    "attributes": {
+      "walkspeed": 0.25
+    }
+  },
+  {
+    "code": "forced-thinking",
+    "type": "positive",
+    "attributes": {
+      "hungerrate": -0.1
+    }
+  },
+  {
+    "code": "pressurized-innovation",
+    "type": "positive",
+    "attributes": {
+      "animalLootDropRate": 0.1,
+    }
+  },
+  {
+    "code": "adynamia",
+    "type": "negative",
+    "attributes": {
+      "maxhealthExtraPoints": -3.5
+    }
+  },
+  {
+    "code": "village-born",
+    "type": "negative",
+    "attributes": {
+      "miningSpeedMul": -0.05,
+      "armorWalkSpeedAffectedness": -0.15,
+    }
+  },
+
+
+
+  {
+    "code": "diligence",
+    "type": "positive",
+    "attributes": {
+      "walkspeed": 0.05
+    }
+  },
+  {
+    "code": "eye-for-detail",
+    "type": "positive",
+    "attributes": {
+      "rangedWeaponsDamage": 0.10,
+      "rangedWeaponsAcc": 0.10,
+      "rangedWeaponsSpeed": 0.10,
+      "bowDrawStrength": 0.10,
+    }
+  },
+  {
+    "code": "untrained",
+    "type": "negative",
+    "attributes": {
+      "meleeWeaponsDamage": 0.20,
+    }
+  },
+
+
+
+  {
+    "code": "anchor-test",
+    "type": "positive",
+    "attributes": {
+      "meleeWeaponsDamage": 0.01,
+    }
+  },
+
+
+
+  {
+    "code": "sorcerer-test",
+    "type": "positive",
+    "attributes": {
+      "meleeWeaponsDamage": 0.01,
+    }
+  },
+]

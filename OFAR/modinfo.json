@@ -1,0 +1,10 @@
+ {
+  "type": "content",
+  "modid": "ofar",
+  "name": "Of Frost & Rust",
+  "description": "A custom mod for the Of Frost & Rust server, curently only custom classes, more to come in the future.",
+  "authors": [".w1ll0w3"],
+  "version": "0_0.2.1",
+  "RequiredOnClient": true,
+  "RequiredOnServer": true
+}

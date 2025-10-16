@@ -1,0 +1,69 @@
+[
+  {
+    "code": "rancher",
+    "enabled": true,
+	"traits": ["field-tender","clean-harvester", "pious-harvester", "path-walker", "farmer-not-a-fighter"],
+	"gear": 
+	[
+	]
+  },
+
+
+
+  {
+    "code": "butcher",
+    "enabled": true,
+	"traits": ["butcher", "carcass-worker", "path-maker", "meat-not-grain", "cleavers-dont-work-on-rocks", "bad-ranged", "fast-metabolism"],
+	"gear": 
+	[
+	]
+  },
+
+
+
+  {
+    "code": "coward",
+    "enabled": true,
+	"traits": ["scaredy-cat", "forced-thinking", "pressurized-innovation", "adynamia", "village-born"],
+	"gear": 
+	[
+		{"type": "Item","code": "game:clothes-upperbody-clockmaker-shirt" },
+		{"type": "Item","code": "game:clothes-lowerbody-clockmaker-pants" },
+		{"type": "Item","code": "game:clothes-hand-clockmaker-wirstguard" },
+		{"type": "Item","code": "game:clothes-foot-peasant-slippers" }
+	]
+  },
+
+
+
+  {
+    "code": "artisan",
+    "enabled": true,
+	"traits": ["clothier", "mender", "diligence", "eye-for-detail", "untrained", "civil", "kind"],
+	"gear": 
+	[
+	]
+  },
+
+
+
+  {
+    "code": "anchor",
+    "enabled": true,
+	"traits": ["anchor-test"],
+	"gear": 
+	[
+	]
+  },
+
+
+  {
+    "code": "sorcerer",
+    "enabled": true,
+	"traits": ["sorcerer-test"],
+	"gear": 
+	[
+	]
+  },
+]
+ 
